@@ -1,0 +1,524 @@
+2026-11-29 12:06:11,828 | INFO | scanner.runScanner:666 | FORENSICS runScanner START dir='FORENSICS_DEMO' dir_exists=True
+2026-11-29 12:06:11,828 | INFO | scanner.runScanner:669 | FORENSICS runScanner FOUND yaml_files=6
+2026-11-29 12:06:11,828 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,828 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,833 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,833 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,835 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,835 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,838 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,838 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,839 | INFO | scanner.scanSingleManifest:262 | FORENSICS scanSingleManifest START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,839 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,839 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,842 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,842 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,842 | INFO | scanner.scanSingleManifest:264 | FORENSICS scanSingleManifest BRANCH path='FORENSICS_DEMO/privileged-pod.yaml' valid_k8s=True valid_helm=False
+2026-11-29 12:06:11,842 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,845 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,845 | INFO | scanner.scanSingleManifest:349 | FORENSICS scanSingleManifest END path='FORENSICS_DEMO/privileged-pod.yaml' within_unames=0 within_pwds=0 within_tokens=0 template_matches=0 valid_taints=0
+2026-11-29 12:06:11,845 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,845 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,849 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,849 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,849 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,853 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,853 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,853 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,856 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,856 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,856 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,859 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,878 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,878 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,882 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,882 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,882 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,885 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,886 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,886 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,889 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,889 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,889 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,893 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,897 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,897 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,901 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,901 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,901 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,904 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,908 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,908 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,912 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,912 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,912 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,916 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,916 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,916 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,921 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,921 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,921 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,924 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,928 | INFO | scanner.scanForTruePID:570 | FORENSICS scanForTruePID START path='FORENSICS_DEMO/privileged-pod.yaml' file_exists=True
+2026-11-29 12:06:11,928 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,928 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,932 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,932 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,932 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,936 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,936 | INFO | scanner.scanForTruePID:601 | FORENSICS scanForTruePID END path='FORENSICS_DEMO/privileged-pod.yaml' findings=0
+2026-11-29 12:06:11,936 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,936 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,941 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,941 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,941 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,947 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,947 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,947 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,952 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,952 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,952 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,957 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,957 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,957 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,963 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,963 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,963 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,968 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,972 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,972 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,975 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,976 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,976 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,979 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,979 | INFO | scanner.scanForHostAliases:873 | FORENSICS scanForHostAliases START path='FORENSICS_DEMO/privileged-pod.yaml' file_exists=True
+2026-11-29 12:06:11,979 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,979 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,983 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,983 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,983 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,986 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,986 | INFO | scanner.scanForHostAliases:900 | FORENSICS scanForHostAliases END path='FORENSICS_DEMO/privileged-pod.yaml' findings=0
+2026-11-29 12:06:11,986 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,986 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,990 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,990 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,990 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,993 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,993 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,994 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:11,997 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:11,997 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:11,997 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:12,001 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,001 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:12,001 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:12,004 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,004 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/privileged-pod.yaml' result=True
+2026-11-29 12:06:12,004 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/privileged-pod.yaml'
+2026-11-29 12:06:12,007 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/privileged-pod.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,008 | INFO | scanner.runScanner:763 | FORENSICS runScanner SCANNED file='FORENSICS_DEMO/privileged-pod.yaml' k8s=True helm=False
+2026-11-29 12:06:12,013 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/ansible-task.yml'
+2026-11-29 12:06:12,013 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/ansible-task.yml'
+2026-11-29 12:06:12,014 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/ansible-task.yml' docs_loaded=1 doc_types=['CommentedSeq']
+2026-11-29 12:06:12,014 | INFO | parser.checkIfValidK8SYaml:114 | FORENSICS checkIfValidK8SYaml REJECT reason=missing_apiVersion_or_kind path='FORENSICS_DEMO/ansible-task.yml' has_apiVersion=False has_kind=False
+2026-11-29 12:06:12,014 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/ansible-task.yml' result=False
+2026-11-29 12:06:12,014 | INFO | scanner.runScanner:767 | FORENSICS runScanner SKIPPED_INVALID file='FORENSICS_DEMO/ansible-task.yml'
+2026-11-29 12:06:12,019 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,019 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,021 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,021 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,022 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,022 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,023 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,023 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,023 | INFO | scanner.scanSingleManifest:262 | FORENSICS scanSingleManifest START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,023 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,023 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,025 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,025 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,025 | INFO | scanner.scanSingleManifest:264 | FORENSICS scanSingleManifest BRANCH path='FORENSICS_DEMO/configMap-app-setup.yaml' valid_k8s=True valid_helm=False
+2026-11-29 12:06:12,025 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,027 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,027 | INFO | scanner.scanForSecrets:168 | FORENSICS scanForSecrets START input_type=dict top_level_keys=4
+2026-11-29 12:06:12,027 | INFO | scanner.scanForSecrets:191 | FORENSICS scanForSecrets END keys_scanned=6 keys_flagged=0
+2026-11-29 12:06:12,027 | INFO | scanner.getItemFromSecret:242 | FORENSICS getItemFromSecret START input_type=dict pos=0
+2026-11-29 12:06:12,027 | INFO | scanner.getItemFromSecret:253 | FORENSICS getItemFromSecret END pos=0 items_returned=0
+2026-11-29 12:06:12,027 | INFO | scanner.getItemFromSecret:242 | FORENSICS getItemFromSecret START input_type=dict pos=1
+2026-11-29 12:06:12,027 | INFO | scanner.getItemFromSecret:253 | FORENSICS getItemFromSecret END pos=1 items_returned=0
+2026-11-29 12:06:12,027 | INFO | scanner.getItemFromSecret:242 | FORENSICS getItemFromSecret START input_type=dict pos=2
+2026-11-29 12:06:12,027 | INFO | scanner.getItemFromSecret:253 | FORENSICS getItemFromSecret END pos=2 items_returned=0
+2026-11-29 12:06:12,027 | INFO | scanner.scanSingleManifest:349 | FORENSICS scanSingleManifest END path='FORENSICS_DEMO/configMap-app-setup.yaml' within_unames=0 within_pwds=0 within_tokens=0 template_matches=0 valid_taints=0
+2026-11-29 12:06:12,027 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,027 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,029 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,029 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,029 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,030 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,030 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,030 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,032 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,032 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,032 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,034 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,034 | INFO | graphtaint.readBashAsStr:129 | FORENSICS readBashAsStr START path='FORENSICS_DEMO/update-configmap.sh' file_exists=True
+2026-11-29 12:06:12,034 | INFO | graphtaint.readBashAsStr:139 | FORENSICS readBashAsStr END path='FORENSICS_DEMO/update-configmap.sh' chars_read=55
+2026-11-29 12:06:12,038 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,038 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,040 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,041 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,041 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,043 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,043 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,043 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,044 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,044 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,044 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,046 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,046 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,046 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,048 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,048 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,048 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,049 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,049 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,049 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,051 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,051 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,051 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,052 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,052 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,052 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,054 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,054 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,054 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,055 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,055 | INFO | scanner.scanForTruePID:570 | FORENSICS scanForTruePID START path='FORENSICS_DEMO/configMap-app-setup.yaml' file_exists=True
+2026-11-29 12:06:12,055 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,055 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,057 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,057 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,057 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,059 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,059 | INFO | scanner.scanForTruePID:601 | FORENSICS scanForTruePID END path='FORENSICS_DEMO/configMap-app-setup.yaml' findings=0
+2026-11-29 12:06:12,059 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,059 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,061 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,061 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,061 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,062 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,062 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,062 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,064 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,064 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,064 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,065 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,065 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,065 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,067 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,067 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,067 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,068 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,068 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,068 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,070 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,070 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,070 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,071 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,072 | INFO | scanner.scanForHostAliases:873 | FORENSICS scanForHostAliases START path='FORENSICS_DEMO/configMap-app-setup.yaml' file_exists=True
+2026-11-29 12:06:12,072 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,072 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,073 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,073 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,073 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,075 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,075 | INFO | scanner.scanForHostAliases:900 | FORENSICS scanForHostAliases END path='FORENSICS_DEMO/configMap-app-setup.yaml' findings=0
+2026-11-29 12:06:12,075 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,075 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,076 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,076 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,076 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,078 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,078 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,078 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,080 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,080 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,080 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,081 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,082 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,082 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,083 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,083 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/configMap-app-setup.yaml' result=True
+2026-11-29 12:06:12,083 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/configMap-app-setup.yaml'
+2026-11-29 12:06:12,085 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/configMap-app-setup.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,085 | INFO | scanner.runScanner:763 | FORENSICS runScanner SCANNED file='FORENSICS_DEMO/configMap-app-setup.yaml' k8s=True helm=False
+2026-11-29 12:06:12,090 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,090 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,093 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,093 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,095 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,095 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,098 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,098 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,098 | INFO | scanner.scanSingleManifest:262 | FORENSICS scanSingleManifest START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,098 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,098 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,100 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,101 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,101 | INFO | scanner.scanSingleManifest:264 | FORENSICS scanSingleManifest BRANCH path='FORENSICS_DEMO/host-pid-alias.yaml' valid_k8s=True valid_helm=False
+2026-11-29 12:06:12,101 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,103 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,103 | INFO | scanner.scanSingleManifest:349 | FORENSICS scanSingleManifest END path='FORENSICS_DEMO/host-pid-alias.yaml' within_unames=0 within_pwds=0 within_tokens=0 template_matches=0 valid_taints=0
+2026-11-29 12:06:12,104 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,104 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,106 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,106 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,106 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,109 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,109 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,109 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,112 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,112 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,112 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,115 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,115 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,115 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,118 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,118 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,118 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,121 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,126 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,126 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,130 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,130 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,130 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,135 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,135 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,135 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,139 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,140 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,140 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,144 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,149 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,149 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,152 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,152 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,152 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,155 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,155 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,155 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,159 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,159 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,159 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,162 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,166 | INFO | scanner.scanForTruePID:570 | FORENSICS scanForTruePID START path='FORENSICS_DEMO/host-pid-alias.yaml' file_exists=True
+2026-11-29 12:06:12,166 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,166 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,170 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,170 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,170 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,174 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,178 | WARNING | scanner.scanForTruePID:593 | FORENSICS scanForTruePID HOSTPID_TRUE path='FORENSICS_DEMO/host-pid-alias.yaml' lines=[6]
+2026-11-29 12:06:12,178 | INFO | scanner.scanForTruePID:601 | FORENSICS scanForTruePID END path='FORENSICS_DEMO/host-pid-alias.yaml' findings=1
+2026-11-29 12:06:12,178 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,178 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,181 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,182 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,182 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,185 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,185 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,185 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,188 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,188 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,188 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,191 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,191 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,191 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,194 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,194 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,194 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,198 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,198 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,198 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,204 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,204 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,204 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,207 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,207 | INFO | scanner.scanForHostAliases:873 | FORENSICS scanForHostAliases START path='FORENSICS_DEMO/host-pid-alias.yaml' file_exists=True
+2026-11-29 12:06:12,207 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,207 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,210 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,210 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,210 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,213 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,217 | WARNING | scanner.scanForHostAliases:898 | FORENSICS scanForHostAliases HOST_ALIASES_FOUND path='FORENSICS_DEMO/host-pid-alias.yaml' entries=1 lines=[7]
+2026-11-29 12:06:12,217 | INFO | scanner.scanForHostAliases:900 | FORENSICS scanForHostAliases END path='FORENSICS_DEMO/host-pid-alias.yaml' findings=1
+2026-11-29 12:06:12,217 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,217 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,220 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,220 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,220 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,223 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,223 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,223 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,226 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,226 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,226 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,229 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,229 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,229 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,232 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,232 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/host-pid-alias.yaml' result=True
+2026-11-29 12:06:12,232 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/host-pid-alias.yaml'
+2026-11-29 12:06:12,236 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/host-pid-alias.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,236 | INFO | scanner.runScanner:763 | FORENSICS runScanner SCANNED file='FORENSICS_DEMO/host-pid-alias.yaml' k8s=True helm=False
+2026-11-29 12:06:12,243 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,243 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,245 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,246 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,247 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,247 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,248 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,249 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,249 | INFO | scanner.scanSingleManifest:262 | FORENSICS scanSingleManifest START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,249 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,249 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,251 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,251 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,251 | INFO | scanner.scanSingleManifest:264 | FORENSICS scanSingleManifest BRANCH path='FORENSICS_DEMO/db-secret.yaml' valid_k8s=True valid_helm=False
+2026-11-29 12:06:12,251 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,252 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,253 | INFO | scanner.scanForSecrets:168 | FORENSICS scanForSecrets START input_type=dict top_level_keys=4
+2026-11-29 12:06:12,253 | WARNING | scanner.scanForSecrets:188 | FORENSICS scanForSecrets SECRET_FOUND key='db_password' usernames=0 passwords=1 keys=0
+2026-11-29 12:06:12,253 | WARNING | scanner.scanForSecrets:188 | FORENSICS scanForSecrets SECRET_FOUND key='db_user' usernames=1 passwords=0 keys=0
+2026-11-29 12:06:12,253 | INFO | scanner.scanForSecrets:191 | FORENSICS scanForSecrets END keys_scanned=7 keys_flagged=2
+2026-11-29 12:06:12,253 | INFO | scanner.getItemFromSecret:242 | FORENSICS getItemFromSecret START input_type=dict pos=0
+2026-11-29 12:06:12,253 | INFO | scanner.getItemFromSecret:253 | FORENSICS getItemFromSecret END pos=0 items_returned=1
+2026-11-29 12:06:12,253 | INFO | scanner.getItemFromSecret:242 | FORENSICS getItemFromSecret START input_type=dict pos=1
+2026-11-29 12:06:12,253 | INFO | scanner.getItemFromSecret:253 | FORENSICS getItemFromSecret END pos=1 items_returned=1
+2026-11-29 12:06:12,253 | INFO | scanner.getItemFromSecret:242 | FORENSICS getItemFromSecret START input_type=dict pos=2
+2026-11-29 12:06:12,253 | INFO | scanner.getItemFromSecret:253 | FORENSICS getItemFromSecret END pos=2 items_returned=0
+2026-11-29 12:06:12,260 | INFO | scanner.scanSingleManifest:349 | FORENSICS scanSingleManifest END path='FORENSICS_DEMO/db-secret.yaml' within_unames=1 within_pwds=1 within_tokens=0 template_matches=0 valid_taints=0
+2026-11-29 12:06:12,260 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,260 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,262 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,262 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,262 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,264 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,264 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,264 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,265 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,265 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,265 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,267 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,267 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,267 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,269 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,269 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,269 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,270 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,270 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,270 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,272 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,272 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,272 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,274 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,274 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,274 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,275 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,276 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,276 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,277 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,277 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,277 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,279 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,279 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,279 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,281 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,281 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,281 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,282 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,282 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,282 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,284 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,284 | INFO | scanner.scanForTruePID:570 | FORENSICS scanForTruePID START path='FORENSICS_DEMO/db-secret.yaml' file_exists=True
+2026-11-29 12:06:12,284 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,284 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,286 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,286 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,286 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,288 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,288 | INFO | scanner.scanForTruePID:601 | FORENSICS scanForTruePID END path='FORENSICS_DEMO/db-secret.yaml' findings=0
+2026-11-29 12:06:12,288 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,288 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,290 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,290 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,290 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,292 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,292 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,292 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,293 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,293 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,293 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,295 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,295 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,295 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,297 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,297 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,297 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,299 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,299 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,299 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,301 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,301 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,301 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,303 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,303 | INFO | scanner.scanForHostAliases:873 | FORENSICS scanForHostAliases START path='FORENSICS_DEMO/db-secret.yaml' file_exists=True
+2026-11-29 12:06:12,303 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,303 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,304 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,304 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,304 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,306 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,306 | INFO | scanner.scanForHostAliases:900 | FORENSICS scanForHostAliases END path='FORENSICS_DEMO/db-secret.yaml' findings=0
+2026-11-29 12:06:12,306 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,306 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,308 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,308 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,308 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,310 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,310 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,310 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,312 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,312 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,312 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,314 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,314 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,314 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,315 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,315 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/db-secret.yaml' result=True
+2026-11-29 12:06:12,315 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/db-secret.yaml'
+2026-11-29 12:06:12,317 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/db-secret.yaml' docs_loaded=1 doc_types=['CommentedMap']
+2026-11-29 12:06:12,317 | INFO | scanner.runScanner:763 | FORENSICS runScanner SCANNED file='FORENSICS_DEMO/db-secret.yaml' k8s=True helm=False
+2026-11-29 12:06:12,325 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='FORENSICS_DEMO/broken.yaml'
+2026-11-29 12:06:12,325 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='FORENSICS_DEMO/broken.yaml'
+2026-11-29 12:06:12,325 | WARNING | parser.loadMultiYAML:184 | FORENSICS loadMultiYAML PARSE_ERROR path='FORENSICS_DEMO/broken.yaml' docs_before_error=0 err='while parsing a flow sequence\n  in "FORENSICS_DEMO/broken.yaml", line 5, column 11\nexpected \',\' or \']\', but got \'<stream end>\'\n  in "FORENSICS_DEMO/broken.yaml", line 6, column 1'
+2026-11-29 12:06:12,326 | INFO | parser.loadMultiYAML:214 | FORENSICS loadMultiYAML END path='FORENSICS_DEMO/broken.yaml' docs_loaded=0 doc_types=[]
+2026-11-29 12:06:12,326 | INFO | parser.checkIfValidK8SYaml:114 | FORENSICS checkIfValidK8SYaml REJECT reason=missing_apiVersion_or_kind path='FORENSICS_DEMO/broken.yaml' has_apiVersion=False has_kind=False
+2026-11-29 12:06:12,326 | INFO | parser.checkIfValidK8SYaml:116 | FORENSICS checkIfValidK8SYaml END path='FORENSICS_DEMO/broken.yaml' result=False
+2026-11-29 12:06:12,326 | INFO | scanner.runScanner:767 | FORENSICS runScanner SKIPPED_INVALID file='FORENSICS_DEMO/broken.yaml'
+2026-11-29 12:06:12,333 | INFO | scanner.runScanner:776 | FORENSICS runScanner END scanned=4 invalid=2 weird=0 sarif_results=15 elapsed_sec=0.51
+2026-11-29 12:06:12,716 | INFO | scanner.getItemFromSecret:242 | FORENSICS getItemFromSecret START input_type=str pos=0
+2026-11-29 12:06:12,716 | ERROR | scanner.getItemFromSecret:245 | FORENSICS getItemFromSecret BAD_INPUT expected=dict got=str
+2026-11-29 12:06:12,716 | INFO | graphtaint.constructHelmString:25 | FORENSICS constructHelmString START input_type=str length=2
+2026-11-29 12:06:12,716 | ERROR | graphtaint.constructHelmString:29 | FORENSICS constructHelmString BAD_INPUT expected=3-item tuple got=str
+2026-11-29 12:06:12,717 | INFO | graphtaint.readBashAsStr:129 | FORENSICS readBashAsStr START path='no/such/script.sh' file_exists=False
+2026-11-29 12:06:12,717 | ERROR | graphtaint.readBashAsStr:136 | FORENSICS readBashAsStr READ_FAILED path='no/such/script.sh' err_type=FileNotFoundError err="[Errno 2] No such file or directory: 'no/such/script.sh'"
+2026-11-29 12:06:12,717 | INFO | scanner.scanForTruePID:570 | FORENSICS scanForTruePID START path='no/such/manifest.yaml' file_exists=False
+2026-11-29 12:06:12,717 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='no/such/manifest.yaml'
+2026-11-29 12:06:12,717 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='no/such/manifest.yaml'
+2026-11-29 12:06:12,717 | ERROR | parser.loadMultiYAML:172 | FORENSICS loadMultiYAML MISSING_FILE path='no/such/manifest.yaml'
+2026-11-29 12:06:12,717 | INFO | scanner.scanForHostAliases:873 | FORENSICS scanForHostAliases START path='no/such/manifest.yaml' file_exists=False
+2026-11-29 12:06:12,717 | INFO | parser.checkIfValidK8SYaml:97 | FORENSICS checkIfValidK8SYaml START path='no/such/manifest.yaml'
+2026-11-29 12:06:12,717 | INFO | parser.loadMultiYAML:170 | FORENSICS loadMultiYAML START path='no/such/manifest.yaml'
+2026-11-29 12:06:12,717 | ERROR | parser.loadMultiYAML:172 | FORENSICS loadMultiYAML MISSING_FILE path='no/such/manifest.yaml'

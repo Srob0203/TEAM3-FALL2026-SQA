@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: demo-pod
+  namespace: default
+spec:
+  hostNetwork: true
+  containers:
+  - name: web
+    image: nginx:1.25
+    env:
+    - name: BACKEND_URL
+      value: "http://backend.internal:8080"
+    securityContext:
+      privileged: true

@@ -43,17 +43,29 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r fuzzer/requirements.txt
 
+      - name: Install yq v4 (SLI-KUBE shells out to it for line numbers)
+        run: |
+          sudo wget -qO /usr/local/bin/yq https://github.com/mikefarah/yq/releases/download/v4.44.3/yq_linux_amd64
+          sudo chmod +x /usr/local/bin/yq
+          pip install numpy
+
       - name: Run Atheris
         #working-directory: fuzzer
         run: python fuzzer/fuzzer.py -max_total_time=180
 
-      - name: Save fuzzing results
+      - name: Run forensics demo (4.b)
+        working-directory: KubeSec-master
+        run: bash run_forensics_demo.sh
+
+      - name: Save fuzzing and forensics results
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: fuzzing-results
           path: |
-            fuzzer/fuzzing_stats.json
-            fuzzer/crash-*
+            fuzzing_stats.json
+            crash-*
+            forensics.log
+            KubeSec-master/forensics.log
           if-no-files-found: warn
           retention-days: 14

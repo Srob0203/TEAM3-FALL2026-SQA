@@ -5,8 +5,11 @@ Construct taint graphs based on weakness types
 '''
 import constants
 import parser 
-import os 
+import os
 from itertools import combinations
+from forensics_logger import get_logger, safe_repr   # FORENSICS (4.b)
+
+logger = get_logger()   # FORENSICS (4.b)
 
 def getYAMLFiles(path_to_dir):
     valid_  = [] 
@@ -18,12 +21,18 @@ def getYAMLFiles(path_to_dir):
                valid_.append(full_p_file)
     return valid_ 
 
-def constructHelmString(hiera_tuple): 
-    str2ret  = constants.YAML_SKIPPING_TEXT 
-    upper_key, key, _ = hiera_tuple 
+def constructHelmString(hiera_tuple):
+    logger.info("FORENSICS constructHelmString START input_type=%s length=%s", type(hiera_tuple).__name__,
+                len(hiera_tuple) if hasattr(hiera_tuple, "__len__") else "n/a")   # FORENSICS (4.b)
+    if not (isinstance(hiera_tuple, (tuple, list)) and len(hiera_tuple) == 3):
+        # the fuzzer (4.a) crashes this method with ValueError on the unpack below; record why first
+        logger.error("FORENSICS constructHelmString BAD_INPUT expected=3-item tuple got=%s", type(hiera_tuple).__name__)   # FORENSICS (4.b)
+    str2ret  = constants.YAML_SKIPPING_TEXT
+    upper_key, key, _ = hiera_tuple
     if ( upper_key != key  ):
-        str2ret =   constants.DOT_SYMBOL +  constants.HELM_VALUE_KW + constants.DOT_SYMBOL + upper_key + constants.DOT_SYMBOL + key 
-    return str2ret 
+        str2ret =   constants.DOT_SYMBOL +  constants.HELM_VALUE_KW + constants.DOT_SYMBOL + upper_key + constants.DOT_SYMBOL + key
+    logger.info("FORENSICS constructHelmString END result=%s", safe_repr(str2ret))   # FORENSICS (4.b)
+    return str2ret
 
 def getHelmTemplateContent( templ_dir ):
     template_content_dict = {}
@@ -117,9 +126,17 @@ def getSHFiles(path_to_dir):
 
 
 def readBashAsStr( path_sh_script ):
+    logger.info("FORENSICS readBashAsStr START path=%s file_exists=%s", safe_repr(path_sh_script), os.path.isfile(str(path_sh_script)))   # FORENSICS (4.b)
     _as_str = constants.YAML_SKIPPING_TEXT
-    with open( path_sh_script , constants.FILE_READ_FLAG) as file_:
-        _as_str = file_.read()
+    try:   # FORENSICS (4.b)
+        with open( path_sh_script , constants.FILE_READ_FLAG) as file_:
+            _as_str = file_.read()
+    except Exception as err_:   # FORENSICS (4.b)
+        # FORENSICS (4.b): record the failure (fuzzer sees FileNotFoundError here) before re-raising unchanged
+        logger.error("FORENSICS readBashAsStr READ_FAILED path=%s err_type=%s err=%s", safe_repr(path_sh_script), type(err_).__name__, safe_repr(str(err_)))
+        raise   # FORENSICS (4.b)
+    # shell scripts can hold credentials, so only the size is logged, never the content
+    logger.info("FORENSICS readBashAsStr END path=%s chars_read=%d", safe_repr(path_sh_script), len(_as_str))   # FORENSICS (4.b)
     return _as_str
 
 def getTaintsFromConfigMaps( script_path ):

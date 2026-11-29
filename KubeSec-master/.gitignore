@@ -159,3 +159,6 @@ cython_debug/
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
 TEST_ARTIFACTS/
+# SQA project 4.b: keep the forensics evidence logs in the repo
+!forensics.log
+!fuzz_forensics.log

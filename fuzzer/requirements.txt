@@ -4,4 +4,8 @@ ruamel.yaml
 requests
 pandas
 sarif-om
+<<<<<<< HEAD
 jschema_to_python
+=======
+jschema_to_python
+>>>>>>> origin/main

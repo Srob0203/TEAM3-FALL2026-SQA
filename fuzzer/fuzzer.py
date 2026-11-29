@@ -10,7 +10,7 @@ import atheris
 
 #remove import
 
-from typing import get_origin, get_args
+#from typing import get_origin, get_args
 
 invocation_counts = {}
 completion_counts = {} #counters for debugging/comprehension
@@ -19,12 +19,15 @@ in_progress = {}
 exception_details = {}
 
 #configurations/selection (output file, functions, source, random seed)
+FUZZ_DIR = Path(__file__).resolve().parent
+PROJECT_DIR = FUZZ_DIR.parent
 TARGET_FILE = "fuzz_targets.json"
-TEST_DATA_DIR = "/testing_materials"
-SCRIPT_TEST_DIR = "/testing_materials/scripts"
+TEST_DATA_DIR = PROJECT_DIR / "testing_materials"
+SCRIPT_TEST_DIR = PROJECT_DIR / "testing_materials/scripts"
 MAX_FUNCTIONS = 10
 RANDOM_SEED = 42
-SOURCE_DIRECTORY = "KubeSec-master"
+
+SOURCE_DIRECTORY = PROJECT_DIR / "KubeSec-master"
 STATS_FILE = "fuzzing_stats.json"
 SAVE_INTERVAL = 100
 total_invocations = 0
@@ -409,7 +412,7 @@ def load_target_functions(targets):
 
     for target in targets:
 
-        filepath = Path(target["file"]).resolve()
+        filepath = (PROJECT_DIR / target["file"]).resolve()
 
         if filepath not in modules:
 
@@ -548,8 +551,12 @@ if __name__ == "__main__":
         )
 
     with atheris.instrument_imports():
-
-        target_functions = load_target_functions(targets)
+       print(f"Script location: {Path(__file__).resolve()}")
+       print(f"Current working directory: {Path.cwd()}")
+       print(f"Fuzzer directory: {FUZZ_DIR}")
+       print(f"Parent directory: {FUZZ_DIR.parent}")
+       print(f"Target directory: {SOURCE_DIRECTORY}")
+       target_functions = load_target_functions(targets)
 
 
 

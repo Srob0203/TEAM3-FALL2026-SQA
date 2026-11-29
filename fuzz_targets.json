@@ -1,0 +1,52 @@
+[
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/parser.py",
+        "function": "loadMultiYAML",
+        "line": 169
+    },
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/scanner.py",
+        "function": "checkIfValidKeyValue",
+        "line": 149
+    },
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/scanner.py",
+        "function": "isValidUserName",
+        "line": 77
+    },
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/forensics_logger.py",
+        "function": "safe_repr",
+        "line": 36
+    },
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/scanner.py",
+        "function": "scanForMissingNetworkPolicy",
+        "line": 519
+    },
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/scanner.py",
+        "function": "scanForResourceLimits",
+        "line": 443
+    },
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/scanner.py",
+        "function": "scanForDefaultNamespace",
+        "line": 393
+    },
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/scanner.py",
+        "function": "scanKeys",
+        "line": 156
+    },
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/graphtaint.py",
+        "function": "getTaintsFromConfigMaps",
+        "line": 125
+    },
+    {
+        "file": "/workspaces/TEAM3-FALL2026-SQA/KubeSec-master/scanner.py",
+        "function": "scanPasswords",
+        "line": 138
+    }
+]

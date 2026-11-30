@@ -1,16 +1,25 @@
 1. Have we completed all tasks?
-    Yes. Both the fuzzer and the forensics integration are complete.
+    Yes. Both the fuzzer and the forensics integration are complete. 10 methods and the scan results are unchanged from the original code.
+
 
 2. How to identify our implementation:
     For the fuzzer:
-    All fuzzer and most of the supporting code are located in the directory fuzzer/ to ensure it doesn't attempt to scan itself. fuzzer.py drives the fuzzing execution. fuzz_targets.json are the functions I specifically selected from KubeSec. requirements.txt has all dependencies listed for GitHub Actions, and fuzzer_overview is documentation. 
+    All fuzzer and most of the supporting code are located in the directory fuzzer/ to ensure it doesn't attempt to scan itself. fuzzer.py drives the fuzzing execution. fuzz_targets.json are the functions I specifically selected from KubeSec. requirements.txt has all dependencies listed for GitHub Actions, and fuzzer_overview is documentation.
+
+   For Forensic Methods:
+   The new file KubeSec-master/forensics_logger.py
+Every added line is marked # FORENSICS (4.b), and grep -n "FORENSICS (4.b)" KubeSec-master/*.py finds them all
+10 methods: runScanner, loadMultiYAML, checkIfValidK8SYaml, scanSingleManifest, scanForSecrets, getItemFromSecret, constructHelmString, readBashAsStr, scanForTruePID, scanForHostAliases
+The evidence files: forensics.log, fuzz_forensics.log, and the two images in screenshots/
+
+
 
     Other supporting code/documentation:
     The saved_crashes/ directory documents a few Atheris-generated outputs that caused crashes/slowdowns. Unfortunately, I forgot to track the origin (which function took in the input). There are also a few screenshots from when it was simply raw Atheris scanning. (The program intentionally catches errors so Atheris gets through all rather than stopping once an error is found).
 
     The testing_materials/ directory contains test scripts for functions that take in paths for scripts (e.g. KubeSec-master/graphtaint.py 's getSHFiles()).
 
-3. How to replicate our work:
+4. How to replicate our work:
     1. Prerequisites - Clone this repo using git clone [link to repo]. All Python code runs on version 3.11. This project has its own dependencies in requirements.txt.
 
     2. Setup - Configuration: This projects works best with a Python virtual environment. Verify that the environment is working on Python version 3.11. Ensure all dependencies are installed by running: pip install -r requirements.txt.
@@ -23,6 +32,7 @@
 
     5. Expected Results/Verification	- After execution terminates, a fuzzing_stats.json file is created. This file should have the following output pattern:
 
+
     '[
     '{
         '"file": "path",
@@ -34,7 +44,11 @@
 
     6. Troubleshooting - Please check your directory variables for fuzzer.py. They are setup to adjust to your own personal directory, but may not work if items are moved around.
 
-4. What we learned:
+5. What we learned:
     a. How to find functions suitable for Atheris (as the tool has its own ways of determining suitability for fuzzing).
     b. How to make a repo compatible for GitHub Actions and how to make a GitHub Actions config file (.yml). Directory problems were the largest issue.
     c. How to properly document statistics/generate meaningful fuzzing output for analysis/integration.
+    d. How to follow the path in which the data will be used to investigate the fate of the program with your fuzzer.
+    e. How to determine where to add forensics based on where your fuzzer crashes. "Fuzzer tells you where forensics tells you why".
+   
+

@@ -51,7 +51,7 @@ jobs:
 
       - name: Run Atheris
         #working-directory: fuzzer
-        run: python fuzzer/fuzzer.py -max_total_time=180
+        run: python fuzzer/fuzz.py -max_total_time=180
 
       - name: Run forensics demo (4.b)
         working-directory: KubeSec-master

@@ -376,8 +376,7 @@ def prepare_arguments(function, fdp):
         else:
             args.append(value)
 
-    print(f"Generated args: {args}", flush=True)
-    print(f"Generated kwargs: {kwargs}", flush=True)
+    
 
     return args, kwargs
 
@@ -514,7 +513,7 @@ def TestOneInput(data):
         print(f"Fuzzing function: {function.__name__}") #print for double checking
         # Unexpected exceptions are intentionally not caught for reporting.
         try:
-            print(f"Testing directory: {args}", flush=True)
+            
             total_invocations += 1
             function(*args, **kwargs)
             completion_counts[name] = completion_counts.get(name, 0) + 1

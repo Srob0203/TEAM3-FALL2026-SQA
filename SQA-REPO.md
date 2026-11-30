@@ -26,6 +26,12 @@ The evidence files: forensics.log, fuzz_forensics.log, and the two images in scr
 
     NOTE: If you are using this project on Windows, you will need to use Windows Subsystem for Linux 2 and run the project there, as Atheris is currently not compatible for native Windows. Although development was performed using VS Code on Windows, execution and testing were performed within Ubuntu.
 
+   Forensic Replication:
+   Install yq v4
+   cd KubeSec-master && bash run_forensics_demo.sh
+   Or check the Actions tab, since every push to main runs it
+ 
+
     3. Input files - No input files are needed for the fuzzer.
 
     4. Execution - To run the file, use the command ' python fuzzer/fuzzer.py -max_total_time=30'. Estimated execeution time is a few minutes.
@@ -44,7 +50,7 @@ The evidence files: forensics.log, fuzz_forensics.log, and the two images in scr
 
     6. Troubleshooting - Please check your directory variables for fuzzer.py. They are setup to adjust to your own personal directory, but may not work if items are moved around.
 
-5. What we learned:
+6. What we learned:
     a. How to find functions suitable for Atheris (as the tool has its own ways of determining suitability for fuzzing).
     b. How to make a repo compatible for GitHub Actions and how to make a GitHub Actions config file (.yml). Directory problems were the largest issue.
     c. How to properly document statistics/generate meaningful fuzzing output for analysis/integration.
